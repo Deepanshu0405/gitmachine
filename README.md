@@ -1,4 +1,3 @@
 # Gitmachine
 
-My GitHub project.
-
+My development repository.
